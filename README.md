@@ -47,11 +47,11 @@ cargo build --release
 ## 開発
 
 コミット済みADRの変更は [adr-guard](https://github.com/tett23/adr-guard) で禁止している。
-adr-guard v0.13.1以降を[インストール](https://github.com/tett23/adr-guard#インストール)したうえで、clone後にgit hookを有効にする。
+adr-guard v0.14.0以降を[インストール](https://github.com/tett23/adr-guard#インストール)したうえで、clone後にgit hookを有効にする。
 adr-guardが無いと、pre-commit hookがすべてのコミットを拒否する。v0.5.0より古いと、引数の誤りでコミットが止まる。v0.8.1より古いと、ステータスの行の検査と記録の保護の一部または全部が手元では行われない。v0.8.2より古いと、リンクだけの変更の一部が手元では拒否される。v0.8.3より古いと、`adr-guard unimplemented` が使えない。v0.10.0より古いと、ADRの番号の重複と修飾子付きの参照の検査が手元では行われない。v0.12.0より古いと、新形式のステータスの行と状態遷移の検査が手元では行われない。
 
 ```sh
-cargo install --git https://github.com/tett23/adr-guard --tag v0.13.1
+cargo install --git https://github.com/tett23/adr-guard --tag v0.14.0
 git config core.hooksPath .githooks
 ```
 

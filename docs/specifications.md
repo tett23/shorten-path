@@ -64,9 +64,9 @@ shorten-path <PATH>
 
 - 仕様の変更はADRを作成し、レビューを受けてから実装する。
 - コミット済みのADRは、`Status:` の行を除いて変更できない。削除・リネームもできない（[ADR 0005](adr/0005-migrate-to-adr-guard.md)）。
-  - 検査には [adr-guard](https://github.com/tett23/adr-guard) v0.13.1 を使う（[ADR 0013](adr/0013-update-adr-guard-to-v0.13.1.md)）。
+  - 検査には [adr-guard](https://github.com/tett23/adr-guard) v0.14.0 を使う（[ADR 0014](adr/0014-update-adr-guard-to-v0.14.0.md)）。
   - gitのpre-commit hook（`.githooks/pre-commit`）が `adr-guard pre-commit --allow-status --allow-links` でコミットを拒否する。
-  - CIの `adr` ジョブが `tett23/adr-guard` のaction（バージョンのタグで指定。現在は `v0.13.1`）で、範囲内の各コミットを検査する（`check-range --allow-status --allow-links`）。あわせて `links`、`check-status`、`check-numbers` を実行する。
+  - CIの `adr` ジョブが `tett23/adr-guard` のaction（バージョンのタグで指定。現在は `v0.14.0`）で、範囲内の各コミットを検査する（`check-range --allow-status --allow-links`）。あわせて `links`、`check-status`、`check-numbers` を実行する。
   - Claude Codeのhookはリポジトリには置かず、開発者のユーザー設定で `adr-guard claude-hook --allow-status` を有効にする。
 - コミット済みのADRのステータスの行の変更は、pre-commit hookとCIで許可する（`--allow-status`、[ADR 0008](adr/0008-update-adr-guard-to-v0.8.0.md)）。adr-guard v0.5.0 以降では、`--allow-status` を付けないとステータスの行も変更できない。
 - コミット済みのADRのリンクだけの変更（インラインリンクと参照形式のリンクの追加・削除・リンク先の変更、画像のリンク先の変更、リンクの参照定義の行の変更）は、pre-commit hookとCIで許可する（`--allow-links`、[ADR 0008](adr/0008-update-adr-guard-to-v0.8.0.md)、[ADR 0010](adr/0010-update-adr-guard-to-v0.8.2.md)）。リンクのテキストの変更、画像の追加・削除、自動リンクや本文のURLの変更は許可しない。
@@ -100,7 +100,8 @@ shorten-path <PATH>
 | [0010](adr/0010-update-adr-guard-to-v0.8.2.md) | adr-guard を v0.8.2 に上げる | 採択→指定するバージョンは[ADR 0011](adr/0011-update-adr-guard-to-v0.8.3.md) |
 | [0011](adr/0011-update-adr-guard-to-v0.8.3.md) | adr-guard を v0.8.3 に上げる | 採択→指定するバージョンは[ADR 0012](adr/0012-update-adr-guard-to-v0.10.0.md) |
 | [0012](adr/0012-update-adr-guard-to-v0.10.0.md) | adr-guard を v0.10.0 に上げる | 採択→指定するバージョンは[ADR 0013](adr/0013-update-adr-guard-to-v0.13.1.md) |
-| [0013](adr/0013-update-adr-guard-to-v0.13.1.md) | adr-guard を v0.13.1 に上げ、ADRのステータスの行を新形式に移す | 採択 |
+| [0013](adr/0013-update-adr-guard-to-v0.13.1.md) | adr-guard を v0.13.1 に上げ、ADRのステータスの行を新形式に移す | 採択→指定するバージョンは[ADR 0014](adr/0014-update-adr-guard-to-v0.14.0.md) |
+| [0014](adr/0014-update-adr-guard-to-v0.14.0.md) | adr-guard を v0.14.0 に更新する | 採択 |
 
 ## 破棄したADR
 
